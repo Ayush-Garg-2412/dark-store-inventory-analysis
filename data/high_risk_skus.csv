@@ -1,0 +1,16 @@
+sku_id,sku_name,category,current_stock,days_remaining,lead_time,reorder_point,stockout_days,urgency,gmv_at_risk
+SKU001,Amul Milk 500ml,Dairy & Breakfast,0.0,0.0,1,78.0,37,CRITICAL,0.0
+SKU002,Amul Butter 100g,Dairy & Breakfast,0.0,0.0,1,47.0,84,CRITICAL,0.0
+SKU005,Britannia Bread White,Dairy & Breakfast,0.0,0.0,1,29.0,84,CRITICAL,0.0
+SKU006,Amul Ghee 500ml,Dairy & Breakfast,0.0,0.0,1,71.0,8,CRITICAL,0.0
+SKU022,Amul Milk 1L Tetra,Dairy & Breakfast,0.0,0.0,1,88.0,78,CRITICAL,0.0
+SKU023,Britannia Cake Rusk,Dairy & Breakfast,0.0,0.0,1,44.0,43,CRITICAL,0.0
+SKU027,Vijaya Butter 100g,Dairy & Breakfast,0.0,0.0,1,45.0,16,CRITICAL,0.0
+SKU031,Banana (dozen),Fruits & Vegetables,0.0,0.0,1,30.0,71,CRITICAL,0.0
+SKU033,Onion 1kg,Fruits & Vegetables,0.0,0.0,1,84.0,30,CRITICAL,0.0
+SKU035,Apple Shimla 500g,Fruits & Vegetables,0.0,0.0,1,65.0,7,CRITICAL,0.0
+SKU044,Ginger 100g,Fruits & Vegetables,0.0,0.0,1,73.0,36,CRITICAL,0.0
+SKU049,Watermelon (small),Fruits & Vegetables,0.0,0.0,1,49.0,65,CRITICAL,0.0
+SKU050,Orange 4pcs,Fruits & Vegetables,0.0,0.0,1,64.0,79,CRITICAL,0.0
+SKU053,Guava 500g,Fruits & Vegetables,0.0,0.0,1,44.0,79,CRITICAL,0.0
+SKU055,Beetroot 500g,Fruits & Vegetables,0.0,0.0,1,38.0,7,CRITICAL,0.0
